@@ -10,12 +10,43 @@ body{
 }
 
 .wrapper{
-    display:flex;
-    gap: 4rem;
-    height: calc(100dvh - 10rem);
+    display: flex;
+    gap: 2rem;
     justify-content: center;
-
+    flex-wrap: wrap;
 }
+
+/* PHONE & SMALL TABLETS (iPhone friendly) */
+@media (max-width: 768px) {
+    body {
+        padding: 2rem 1rem;
+    }
+
+    .wrapper {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .left, .right {
+        width: 100%;
+    }
+
+    .right {
+        border-left: none;
+        border-top: 4px solid #333;
+        padding-top: 1.5rem;
+    }
+
+    input, button {
+        font-size: 1.05rem;
+        padding: 12px;
+    }
+
+    .item {
+        font-size: 1.15rem;
+    }
+}
+
 
 .left, .right{
     align-content: center;
@@ -113,4 +144,5 @@ ul{
 
 .item > * {
     align-content: center;
+
 }
